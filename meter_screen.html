@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Braga8 - Meter Data</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+    <div class="app-container">
+        <aside class="sidebar">
+            <div class="sidebar-logo">
+                <img src="assets/braga8-logo.svg" class="logo-image">
+            </div>
+
+            <h1 class="sidebar-title">Dashboard</h1>
+
+            <nav class="sidebar-nav">
+                <div class="menu-group">
+                    <a href="#" class="menu-item">
+                        <span><i class="fa-solid fa-shop"></i></span>
+                        <span>Tenant & Unit</span>
+                    </a>
+                    <div class="submenu">
+                        <a href="index.html">Tenant List</a>
+                        <a href="#">Unit List</a>
+                    </div>
+                </div>
+
+                <div class="menu-group active">
+                    <a href="#" class="menu-item">
+                        <span><i class="fa-solid fa-gear"></i></span>
+                        <span>Utilities</span>
+                    </a>
+                    <div class="submenu">
+                        <a href="meter_screen.html">Meter Data</a>
+                        <a href="#">Meter Readings</a>
+                    </div>
+                </div>
+
+                <div class="menu-group">
+                    <a href="#" class="menu-item">
+                        <span><i class="fa-solid fa-money-bill"></i></span>
+                        <span>Tarif & Billings</span>
+                    </a>
+                    <div class="submenu">
+                        <a href="#">Tarif Setup</a>
+                        <a href="#">Generate Tagihan</a>
+                        <a href="#">Invoice</a>
+                    </div>
+                </div>
+
+                <div class="menu-group">
+                    <a href="#" class="menu-item">
+                        <span><i class="fa-solid fa-money-bill"></i></span>
+                        <span>Payment</span>
+                    </a>
+                    <div class="submenu">
+                        <a href="#">Payment Status</a>
+                        <a href="#">Payment Logs</a>
+                    </div>
+                </div>
+
+                <div class="menu-group">
+                    <a href="#" class="menu-item">
+                        <span><i class="fa-solid fa-list"></i></span>
+                        <span>Reports</span>
+                    </a>
+                </div>
+
+                <div class="menu-group">
+                    <a href="#" class="menu-item">
+                        <span><i class="fa-solid fa-triangle-exclamation"></i></span>
+                        <span>Complaints</span>
+                    </a>
+                </div>
+
+                <div class="menu-group">
+                    <a href="#" class="menu-item">
+                        <span><i class="fa-solid fa-user"></i></span>
+                        <span>User Management</span>
+                    </a>
+                </div>
+
+                <div class="menu-group">
+                    <a href="#" class="menu-item">
+                        <span><i class="fa-solid fa-money-bill"></i></span>
+                        <span>Audit Log</span>
+                    </a>
+                </div>
+
+                <div class="menu-group">
+                    <a href="#" class="menu-item">
+                        <span><i class="fa-solid fa-sliders"></i></span>
+                        <span>Settings</span>
+                    </a>
+                </div>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <header class="main-header">
+                <div class="header-title">
+                    <h1>Utility Meters</h1>
+                    <p>Braga8 Utility Billing Management</p>
+                </div>
+                <div class="header-user">
+                    <button class="notif-btn"><i data-lucide="bell"></i></button>
+                    <div class="profile-avatar"><i data-lucide="user"></i></div>
+                </div>
+            </header>
+
+            <div class="toolbar">
+                <div class="search-wrapper">
+                    <input type="text" placeholder="Search Meter...">
+                    <span class="icon"><i data-lucide="search"></i></span>
+                </div>
+                <button id="btnCreate" class="create-btn">+ Add New Meter</button>
+            </div>
+
+            <div class="card-stack">
+                <div class="tenant-card">
+                    <div class="card-header-inner">
+                        <h3>Tenant: <span>Burger Bangor</span></h3>
+                        <span class="badge">2 Units</span>
+                    </div>
+                    <table class="grid-table">
+                        <thead>
+                            <tr>
+                                <th>Unit</th>
+                                <th>Meter Number</th>
+                                <th>Type</th>
+                                <th>Capacity</th>
+                                <th>Tariff Type</th>
+                                <th>Category</th>
+                                <th style="text-align: center;">Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>2A</td>
+                                <td>MTR-001</td>
+                                <td><span class="pill pill-water">Water</span></td>
+                                <td>2000 L</td>
+                                <td>Normal</td>
+                                <td>Pascabayar</td>
+                                <td class="action-cells">
+                                    <button class="view-green-btn"><i data-lucide="eye"></i> View</button>
+                                    <button class="light-brown-btn"><i data-lucide="edit-3"></i> Edit</button>
+                                    <button class="dark-brown-button delete-btn"><i data-lucide="trash-2"></i> Delete</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>2B</td>
+                                <td>ELC-102</td>
+                                <td><span class="pill pill-electricity">Electricity</span></td>
+                                <td>2200 VA</td>
+                                <td>Industrial</td>
+                                <td>Pascabayar</td>
+                                <td class="action-cells">
+                                    <button class="view-green-btn"><i data-lucide="eye"></i> View</button>
+                                    <button class="light-brown-btn"><i data-lucide="edit-3"></i> Edit</button>
+                                    <button class="dark-brown-button delete-btn"><i data-lucide="trash-2"></i> Delete</button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="tenant-card">
+                    <div class="card-header-inner">
+                        <h3>Tenant: <span>Fore Coffee</span></h3>
+                        <span class="badge">1 Unit</span>
+                    </div>
+                    <table class="grid-table">
+                        <thead>
+                            <tr>
+                                <th>Unit</th>
+                                <th>Meter Number</th>
+                                <th>Type</th>
+                                <th>Capacity</th>
+                                <th>Tariff Type</th>
+                                <th>Category</th>
+                                <th style="text-align: center;">Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>L1-05</td>
+                                <td>MTR-055</td>
+                                <td><span class="pill pill-water">Water</span></td>
+                                <td>1500 L</td>
+                                <td>Normal</td>
+                                <td>Pascabayar</td>
+                                <td class="action-cells">
+                                    <button class="view-green-btn"><i data-lucide="eye"></i> View</button>
+                                    <button class="light-brown-btn"><i data-lucide="edit-3"></i> Edit</button>
+                                    <button class="dark-brown-button delete-btn"><i data-lucide="trash-2"></i> Delete</button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </main>
+        
+        <div class="modal-overlay" id="modalCreateTenant">
+            <div class="modal-card">
+                <button class="close-modal">&times;</button>
+                <h2 class="modal-title">Add New Meter</h2>
+                <form class="modal-form">
+    <div class="input-group">
+        <label>Choose a Unit</label>
+        <input type="text" placeholder="Enter Unit Name" class="input-glow-orange">
+    </div>
+
+    <div class="input-group">
+        <label>Meter Type</label>
+        <input type="text" placeholder="e.g. Water / Electricity">
+    </div>
+
+    <div class="form-row">
+        <div class="input-group">
+            <label>Meter Number</label>
+            <input type="text" placeholder="e.g. MTR-001">
+        </div>
+        <div class="input-group">
+            <label>Capacity</label>
+            <input type="text" placeholder="e.g. 2000">
+        </div>
+    </div>
+
+    <div class="form-row">
+        <div class="input-group multiplier-group">
+            <label>Multiplier (Optional)</label>
+            <div class="lock-input-wrapper">
+                <input type="number" id="multiplierInput" placeholder="PIN to Edit" disabled>
+                <button type="button" class="lock-btn" onclick="unlockMultiplier()">
+                    <i class="fa-solid fa-lock"></i>
+                </button>
+            </div>
+        </div>
+
+        <div class="input-group">
+    <label>Tariff Group</label>
+    <div class="custom-select-wrapper" id="tariffDropdown">
+        <div class="select-trigger">
+            <span>Select Tariff</span>
+            <i class="fa-solid fa-chevron-down"></i>
+        </div>
+        <div class="custom-options">
+            <div class="option">Normal</div>
+            <div class="option">Industrial</div>
+            <div class="option">Social</div>
+        </div>
+    </div>
+</div>
+    </div>
+
+    <button type="submit" class="save-tenant-btn">Save Meter Data</button>
+</form>
+            </div>
+        </div>
+
+        <div class="modal-overlay" id="modalEditMeter">
+    <div class="modal-card">
+        <button class="close-modal">&times;</button>
+        <h2 class="modal-title">Edit Meter</h2>
+        <form class="modal-form">
+            <div class="input-group">
+                <label>Choose a Unit</label>
+                <input type="text" placeholder="Enter Unit Name" class="input-glow-orange">
+            </div>
+
+            <div class="input-group">
+                <label>Meter Type</label>
+                <input type="text" placeholder="e.g. Water / Electricity">
+            </div>
+
+            <div class="form-row">
+                <div class="input-group">
+                    <label>Meter Number</label>
+                    <input type="text" placeholder="e.g. MTR-001">
+                </div>
+                <div class="input-group">
+                    <label>Capacity</label>
+                    <input type="text" placeholder="e.g. 2000">
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="input-group multiplier-group">
+                    <label>Multiplier (Optional)</label>
+                    <div class="lock-input-wrapper">
+                        <input type="number" id="multiplierInputEdit" placeholder="PIN to Edit" disabled>
+                        <button type="button" class="lock-btn" onclick="unlockMultiplierEdit()">
+                            <i class="fa-solid fa-lock"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label>Tariff Group</label>
+                    <div class="custom-select-wrapper" id="tariffDropdownEdit">
+                        <div class="select-trigger">
+                            <span>Select Tariff</span>
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </div>
+                        <div class="custom-options">
+                            <div class="option">Normal</div>
+                            <div class="option">Industrial</div>
+                            <div class="option">Social</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <button type="submit" class="save-tenant-btn">Update Meter Data</button>
+        </form>
+    </div>
+</div>
+
+<div class="modal-overlay" id="modalViewMeter">
+    <div class="modal-card detail-card">
+        <button class="close-modal">&times;</button>
+        <h2 class="modal-title">Meter Details</h2>
+        
+        <div class="detail-grid">
+            <div class="detail-item">
+                <label>Unit</label>
+                <p>Unit 2A</p>
+            </div>
+            <div class="detail-item">
+                <label>Meter Type</label>
+                <p>Electricity</p>
+            </div>
+            <div class="detail-item">
+                <label>Meter Number</label>
+                <p>3842</p>
+            </div>
+            <div class="detail-item">
+                <label>Meter Capacity</label>
+                <p>2894 KWH</p>
+            </div>
+            <div class="detail-item">
+                <label>Meter Category</label>
+                <p>Pascabayar</p>
+            </div>
+            <div class="detail-item">
+                <label>Tariff Group</label>
+                <p>23</p>
+            </div>
+        </div>
+    </div>
+</div>
+        <div class="modal-overlay" id="modalDeleteTenant">
+            <div class="modal-card delete-popup-card">
+                <button class="close-modal">&times;</button>
+                <h2 class="modal-title popup-title">Delete this Meter?</h2>
+                <div class="popup-actions">
+                    <button class="popup-btn btn-yes">Yes</button>
+                    <button class="popup-btn btn-no">No</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="meter_script.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
